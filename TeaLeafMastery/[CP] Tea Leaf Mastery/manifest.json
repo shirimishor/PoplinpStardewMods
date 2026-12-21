@@ -1,0 +1,10 @@
+{
+  "Name": "[CP] Tea Leaf Mastery",
+  "Author": "Poplinp",
+  "Version": "1.0.0",
+  "Description": "TBD",
+  "UniqueID": "Poplinp.TeaLeafMastery",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}
