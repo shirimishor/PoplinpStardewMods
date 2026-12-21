@@ -2,7 +2,7 @@
   "Name": "Tea Leaf Mastery",
   "Author": "Poplinp",
   "Version": "1.0.0",
-  "Description": "TBD",
+  "Description": "Master the art of tea growing as you grow closer to Caroline.",
   "UniqueID": "Poplinp.TeaLeafMasteryCore",
   "EntryDll": "TeaLeafMastery.dll",
   "MinimumApiVersion": "4.0.0"
