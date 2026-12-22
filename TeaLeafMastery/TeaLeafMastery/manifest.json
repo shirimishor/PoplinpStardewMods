@@ -5,5 +5,8 @@
   "Description": "Master the art of tea growing as you grow closer to Caroline.",
   "UniqueID": "Poplinp.TeaLeafMasteryCore",
   "EntryDll": "TeaLeafMastery.dll",
-  "MinimumApiVersion": "4.0.0"
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [
+    "Nexus:57479"
+  ]
 }

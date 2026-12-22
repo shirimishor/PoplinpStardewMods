@@ -6,5 +6,8 @@
   "UniqueID": "Poplinp.TeaLeafMastery",
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher"
-  }
+  },
+  "UpdateKeys": [
+    "Nexus:57479"
+  ]
 }
