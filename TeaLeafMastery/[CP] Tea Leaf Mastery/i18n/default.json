@@ -8,10 +8,11 @@
   "SunroomScene.QuickQuestion.1": "I'm doing just fine!",
   "SunroomScene.QuickQuestion.2": "Everyone needs a little relaxation every now and again.",
   "SunroomScene.QuickAnswer.0": "Oh, I can only imagine.",
-  "SunroomScene.QuickAnswer.1": "Oh? Well, you truly are made for this life...",
+  "SunroomScene.QuickAnswer.1": "Oh? Well, you truly are made for this life...$2",
   "SunroomScene.QuickAnswer.2": "I agree. That is why I created this place. I am glad you find it so soothing.$1",
-  "SunroomScene.2": "Would you stay with me for a bit, sweetie? I bet you could teach me a thing or two with all your farming expertise.",
+  "SunroomScene.2": "Would you stay with me for a bit, sweetie?#$b#I bet you could teach me a thing or two with all your farming expertise.",
   "SunroomScene.3": "I really do enjoy your company.",
   "SunroomScene.4": "Perhaps there are still little things you don't know. Here, let me show you...",
-  "SunroomScene.MasteryMessage": "Caroline showed me how she tends to her plants. Tea bushes now produce tea leaves for an additional week every season!"
+  "SunroomScene.MasteryMessage.0": "Caroline showed you how she tends to her plants.",
+  "SunroomScene.MasteryMessage.1": "Tea bushes now produce tea leaves for an additional week every season!"
 }
