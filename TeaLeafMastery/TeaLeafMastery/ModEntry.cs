@@ -1,5 +1,6 @@
 using HarmonyLib;
 using StardewModdingAPI;
+using StardewModdingAPI.Events;
 using StardewValley;
 using SObject = StardewValley.Object;
 using StardewValley.TerrainFeatures;
@@ -16,17 +17,24 @@ namespace TeaLeafMastery
     /// <summary>The mod entry point.</summary>
     internal sealed class ModEntry : Mod
     {
+
+        private IModHelper helper;
+        internal static ICustomBushApi? customBushApi { get; private set; }
+
         /// <summary>The mod entry point, called after the mod is first loaded.</summary>
         /// <param name="helper">Provides simplified APIs for writing mods.</param>
         public override void Entry(IModHelper helper)
         {
-            
+            this.helper = helper;
+
             var harmony = new Harmony(ModManifest.UniqueID);
 
             harmony.Patch(
                 original: AccessTools.Method(typeof(Bush), "inBloom"),
                 postfix: new HarmonyMethod(typeof(ModEntry), nameof(inBloom_Postfix))
             );
+
+            helper.Events.GameLoop.GameLaunched += this.OnGameLaunched;
         }
 
         public static bool hasTeaPowerAny()
@@ -49,6 +57,9 @@ namespace TeaLeafMastery
             Bush __instance
             )
         {
+            
+            if (customBushApi?.IsCustomBush(__instance) == true) return __result;
+
             if (__instance.size.Value != 3 || __result || !hasTeaPowerAny()) return __result;
 
             Season season = __instance.Location.GetSeason();
@@ -65,7 +76,13 @@ namespace TeaLeafMastery
             return inBloom;
         }
 
-        
+        private void OnGameLaunched(object? sender, GameLaunchedEventArgs e)
+        {
+            customBushApi = helper.ModRegistry.GetApi<ICustomBushApi>("furyx639.CustomBush");
+        }
+
+
+
 
     }
 }
